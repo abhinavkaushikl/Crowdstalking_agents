@@ -1,0 +1,8 @@
+{
+  "name": "crowdstalking-assets",
+  "private": true,
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/geist-mono": "^5.1.0"
+  }
+}
